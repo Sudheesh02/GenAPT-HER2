@@ -1,0 +1,9 @@
+{
+  "status": "PAUSED_FOR_NIGHT",
+  "paused_at": "2026-08-23T13:53:44Z",
+  "last_completed_step": "Time",
+  "total_target_steps": "2500000",
+  "checkpoint_file": "/home/sudheesh02/bioe3/final_rescue/md/resc_chimera_kissing_seq20/md_5ns.cpt",
+  "trajectory_file": "/home/sudheesh02/bioe3/final_rescue/md/resc_chimera_kissing_seq20/md_5ns.xtc",
+  "resume_command": "bash /home/sudheesh02/bioe3/final_rescue/scripts/resume_night_simulation.sh"
+}

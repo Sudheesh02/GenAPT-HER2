@@ -1,0 +1,60 @@
+{
+  "pipeline_name": "GenApt-HER2 Final Rescue",
+  "created_at": "2026-08-22T00:36:52.990064+00:00",
+  "last_updated": "2026-08-25T05:05:53.730090+00:00",
+  "stages": {
+    "stage0_scaffolds": {
+      "status": "COMPLETED",
+      "completed_at": "2026-08-23T12:46:55.239959+00:00"
+    },
+    "stage1_grnade": {
+      "status": "COMPLETED",
+      "completed_at": "2026-08-23T12:46:55.239959+00:00"
+    },
+    "stage2_vienna": {
+      "status": "COMPLETED",
+      "completed_at": "2026-08-23T12:46:55.239959+00:00"
+    },
+    "stage3_rhofold": {
+      "status": "COMPLETED",
+      "completed_at": "2026-08-23T12:46:55.239959+00:00"
+    },
+    "stage4_hdock": {
+      "status": "COMPLETED",
+      "completed_at": "2026-08-23T12:46:55.239959+00:00"
+    },
+    "stage5_md": {
+      "status": "COMPLETED",
+      "completed_at": "2026-08-23T12:46:55.239959+00:00"
+    },
+    "stage6_esf2": {
+      "status": "COMPLETED",
+      "completed_at": "2026-08-23T12:46:55.239959+00:00"
+    },
+    "stage7_report": {
+      "status": "COMPLETED",
+      "completed_at": "2026-08-23T12:46:55.239959+00:00"
+    },
+    "stage8_5ns_extension": {
+      "status": "COMPLETED",
+      "completed_at": "2026-08-25T05:05:53.730090+00:00",
+      "verdict": "REJECT",
+      "esf2_metrics": {
+        "Phe573_occupancy_pct": 100.0,
+        "Phe573_mean_contacts": 101.98,
+        "Pro557_occupancy_pct": 49.1,
+        "Pro557_mean_contacts": 13.53,
+        "Glu558_occupancy_pct": 95.6,
+        "Glu558_mean_contacts": 20.85,
+        "core_mean_contacts": 244.2,
+        "rest_mean_contacts": 90.3,
+        "core_epitope_share_pct": 73.0,
+        "rest_d4_share_pct": 27.0,
+        "com_start_nm": 1.652,
+        "com_end_nm": 2.908,
+        "delta_com_nm": 1.256,
+        "loop_573_576_collapse": false
+      }
+    }
+  }
+}

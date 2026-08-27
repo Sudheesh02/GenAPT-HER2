@@ -1,0 +1,10 @@
+
+integrator  = steep
+emtol       = 100.0
+emstep      = 0.001
+nsteps      = 5000
+cutoff-scheme = Verlet
+coulombtype = Cut-off
+rcoulomb    = 2.0
+rvdw        = 2.0
+pbc         = xyz

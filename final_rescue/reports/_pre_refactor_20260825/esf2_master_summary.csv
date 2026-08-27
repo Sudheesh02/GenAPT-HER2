@@ -1,0 +1,2 @@
+cand_id,scaffold,name,plddt,rmsd_scaffold_A,hdock_score,Phe573_occ_pct,Pro557_occ_pct,Glu558_occ_pct,core_share_pct,rest_share_pct,delta_com_nm,loop_collapse,triggered_rules,verdict
+resc_chimera_kissing_seq20,resc_chimera_kissing,Class 1: Chimeric Kissing Dimer Platform (Arm1 Pro557/Glu558 + Arm2 Phe573),0.3837,18.71,-364.66,N/A,N/A,N/A,N/A,N/A,N/A,N/A,,REJECT

@@ -1,0 +1,3 @@
+candidate_id,window_ns,n_frames,Phe573_occ_pct,Pro557_occ_pct,Glu558_occ_pct,core_share_pct,rest_share_pct,com_start_nm,com_end_nm,delta_com_nm,loop_collapse,triggered_rules,verdict
+resc_chimera_kissing_seq20,2.0,201,55.2,100.0,100.0,47.4,52.6,1.652,3.093,1.441,Yes,"4,5",REJECT
+resc_chimera_kissing_seq20,2.0,201,55.2,100.0,100.0,47.4,52.6,1.652,3.093,1.441,Yes,"4,5",REJECT

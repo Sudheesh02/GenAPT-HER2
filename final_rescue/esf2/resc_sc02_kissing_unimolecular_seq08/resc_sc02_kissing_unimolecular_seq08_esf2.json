@@ -1,0 +1,37 @@
+{
+  "candidate_id": "resc_sc02_kissing_unimolecular_seq08",
+  "window_ns": [
+    0.0,
+    2.0
+  ],
+  "total_frames": 201,
+  "metrics": {
+    "Phe573_occupancy_pct": 100.0,
+    "Phe573_mean_contacts": 66.81,
+    "Pro557_occupancy_pct": 24.9,
+    "Pro557_mean_contacts": 2.99,
+    "Glu558_occupancy_pct": 81.1,
+    "Glu558_mean_contacts": 16.88,
+    "core_mean_contacts": 318.1,
+    "rest_mean_contacts": 257.2,
+    "core_epitope_share_pct": 56.0,
+    "rest_d4_share_pct": 44.0,
+    "com_start_nm": 1.868,
+    "com_end_nm": 2.523,
+    "delta_com_nm": 0.655,
+    "loop_573_576_collapse": false
+  },
+  "rules_triggered": {
+    "rule1_phe573_below_50": false,
+    "rule2_pro557_below_50": true,
+    "rule3_core_share_below_40": false,
+    "rule4_delta_com_above_0p50": true,
+    "rule5_loop_collapse_true": false
+  },
+  "triggered_rule_numbers": [
+    "2",
+    "4"
+  ],
+  "verdict": "REJECT",
+  "verdict_reason": "Rule 2 triggered: Pro557 occ (24.9%) < 50%; Rule 4 triggered: \u0394COM (0.655 nm) > 0.50 nm"
+}

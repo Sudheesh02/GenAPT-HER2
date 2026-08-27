@@ -1,0 +1,2 @@
+candidate_id,window_ns,n_frames,Phe573_occ_pct,Pro557_occ_pct,Glu558_occ_pct,core_share_pct,rest_share_pct,com_start_nm,com_end_nm,delta_com_nm,loop_collapse,triggered_rules,verdict
+resc_sc02_kissing_unimolecular_seq08,2.0,201,100.0,24.9,81.1,56.0,44.0,1.868,2.523,0.655,No,"2,4",REJECT

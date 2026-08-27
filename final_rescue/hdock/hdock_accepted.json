@@ -1,0 +1,58 @@
+[
+  {
+    "cand_id": "resc_chimera_kissing_seq20",
+    "scaffold": "resc_chimera_kissing",
+    "name": "Class 1: Chimeric Kissing Dimer Platform (Arm1 Pro557/Glu558 + Arm2 Phe573)",
+    "sequence": "GGUGGUGUAGUAGUGGAGCCACCCUUGGUGUAACAUUAUAGCCAAG",
+    "length": 46,
+    "gc": 50.0,
+    "temperature": 0.12,
+    "origin": "grnade_3d_sample",
+    "native_seq": "GGCAAUGAAGCGCGCACGUUGCCGGCAAUGAAGCGCGCACGUUGCC",
+    "sec_struct": "((((((((.......))))))))((((((((.......))))))))",
+    "arm_span_A": 15.6,
+    "pdb_rna_only": "/home/sudheesh02/bioe3/final_rescue/scaffolds/resc_chimera_kissing.pdb",
+    "mfe_dg": -14.2,
+    "mfe_struct": "((((((...........))))))(((((((((....)))).)))))",
+    "ensemble_dg": -15.28,
+    "ensemble_defect": 0.1742,
+    "target_ensemble_defect": 0.3008,
+    "p_mfe": 0.1723,
+    "poly_u": 2,
+    "gc_pct": 50.0,
+    "vienna_pass": true,
+    "vienna_fails": [],
+    "rhofold_plddt": 0.3837,
+    "rhofold_c4_rmsd": 18.71,
+    "rhofold_pdb": "/home/sudheesh02/bioe3/final_rescue/generation/rhofold_pdbs/resc_chimera_kissing_seq20.pdb",
+    "rhofold_pass": false,
+    "hdock_top_score": -364.66,
+    "hdock_model_idx": 9,
+    "hdock_complex_pdb": "/home/sudheesh02/bioe3/final_rescue/hdock/work/resc_chimera_kissing_seq20/model_9.pdb",
+    "hdock_contact_stats": {
+      "ok": true,
+      "all_three_hotspots": true,
+      "n_hot_residues_hit": 3,
+      "hot_counts": {
+        "557": 7,
+        "558": 8,
+        "573": 6
+      },
+      "n_epi_contacts": 29,
+      "n_rest_contacts": 40,
+      "slide_ratio": 1.379,
+      "epi_per_res": {
+        "542": 8,
+        "557": 7,
+        "558": 8,
+        "573": 6,
+        "574": 0,
+        "575": 0,
+        "576": 0
+      },
+      "reason": "pass",
+      "model_pdb": "/home/sudheesh02/bioe3/final_rescue/hdock/work/resc_chimera_kissing_seq20/model_9.pdb"
+    },
+    "hdock_pass": true
+  }
+]

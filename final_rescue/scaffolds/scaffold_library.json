@@ -1,0 +1,33 @@
+[
+  {
+    "id": "resc_chimera_kissing",
+    "name": "Class 1: Chimeric Kissing Dimer Platform (Arm1 Pro557/Glu558 + Arm2 Phe573)",
+    "parent_pdb": "1BAU",
+    "length_nt": 46,
+    "native_sequence": "GGCAAUGAAGCGCGCACGUUGCCGGCAAUGAAGCGCGCACGUUGCC",
+    "chimeric_design_sequence": "GGGGGCUUAGCUUCGAAGCCCCCCUUGGUGUACCAAAAUAGCCAAG",
+    "secondary_structure": "((((((((.......))))))))((((((((.......))))))))",
+    "arm_span_A": 15.6,
+    "pdb_rna_only": "scaffolds/resc_chimera_kissing.pdb"
+  },
+  {
+    "id": "resc_rigid_3wj",
+    "name": "Class 2: Rigid 3-Way Junction Dual-Clamp (14.8 A span)",
+    "parent_pdb": "1Y26",
+    "length_nt": 51,
+    "native_sequence": "AAUCCUAAUGAUAUGGUUUGGGAGUUUCUACCAAGAGCCUUAAACUCUUGA",
+    "secondary_structure": "(((..((((.......))))..)))..((((((.......)))))).....",
+    "arm_span_A": 14.8,
+    "pdb_rna_only": "scaffolds/resc_rigid_3wj.pdb"
+  },
+  {
+    "id": "resc_srl_dual",
+    "name": "Class 3: Extended Sarcin-Ricin Dual Clamp (6 bp GC stem)",
+    "parent_pdb": "1Q9A",
+    "length_nt": 39,
+    "native_sequence": "UUUUUUUGCUCCUAGUACGAGAGGACCGGAGUGGGGGGG",
+    "secondary_structure": "(((((((((((............))))))))))))))))",
+    "arm_span_A": 16.2,
+    "pdb_rna_only": "scaffolds/resc_srl_dual.pdb"
+  }
+]

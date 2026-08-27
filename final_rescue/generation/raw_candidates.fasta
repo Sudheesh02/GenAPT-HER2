@@ -1,0 +1,150 @@
+>resc_chimera_kissing_seq01 scaffold=resc_chimera_kissing temp=0.10 GC=56.5% L=46 origin=rational_chimera
+GGGGGCUUAGCUUCGAAGCCCCCCUUGGUGUACCAAAAUAGCCAAG
+>resc_chimera_kissing_seq02 scaffold=resc_chimera_kissing temp=0.10 GC=56.5% L=46 origin=rational_chimera
+GGGGGCUUAGCUUCGAAGCCCCCGUUGGUGUACCAAAAUAGCCAAC
+>resc_chimera_kissing_seq03 scaffold=resc_chimera_kissing temp=0.10 GC=56.5% L=46 origin=rational_chimera
+GGGGGCUUAGCUUCGAAGCCCCCCUUGGUGUACAAGUAUAGCCAAG
+>resc_chimera_kissing_seq04 scaffold=resc_chimera_kissing temp=0.10 GC=56.5% L=46 origin=rational_chimera
+GGGGGCUUAGCUUCGAAGCCCCCGUUGGUGUACCAAAAUAGCCAAG
+>resc_chimera_kissing_seq05 scaffold=resc_chimera_kissing temp=0.10 GC=60.9% L=46 origin=grnade_3d_sample
+GGGGGUGUACUGUUGGAGCCCCCCUUGGUGUACUCGGAUAGCCAAG
+>resc_chimera_kissing_seq06 scaffold=resc_chimera_kissing temp=0.10 GC=58.7% L=46 origin=grnade_3d_sample
+GGUGGCGAAAUCUGGGAGCCACCCUUGGUGUACCAGUCUAGCCAAG
+>resc_chimera_kissing_seq07 scaffold=resc_chimera_kissing temp=0.10 GC=52.2% L=46 origin=grnade_3d_sample
+GGGGGUGAAAUCUGAGAGCCCCCCUUGGUGUAACAAAAUAGCCAAG
+>resc_chimera_kissing_seq08 scaffold=resc_chimera_kissing temp=0.10 GC=60.9% L=46 origin=grnade_3d_sample
+GGGGGCGAAAUCUGGGAGCCCCCCUUGGUGUACCAGAAUAGCCAAG
+>resc_chimera_kissing_seq09 scaffold=resc_chimera_kissing temp=0.10 GC=56.5% L=46 origin=grnade_3d_sample
+GGGGGUGUAGUAGUGGAGCCCCCCUUGGUGUACCAUUAUAGCCAAG
+>resc_chimera_kissing_seq10 scaffold=resc_chimera_kissing temp=0.10 GC=52.2% L=46 origin=grnade_3d_sample
+GGAGGCUAAAUCUGGUAGCCUCCCUUGGUGUACCAUUCUAGCCAAG
+>resc_chimera_kissing_seq11 scaffold=resc_chimera_kissing temp=0.10 GC=52.2% L=46 origin=grnade_3d_sample
+GGUGGUGUAGUAGUGAAGCCACCCUUGGUGUACCAUCAUAGCCAAG
+>resc_chimera_kissing_seq12 scaffold=resc_chimera_kissing temp=0.10 GC=60.9% L=46 origin=grnade_3d_sample
+GGUGGCGAAAUCUGGGAGCCACCCUCGGUGUACCCUUUUAGCCGAG
+>resc_chimera_kissing_seq13 scaffold=resc_chimera_kissing temp=0.10 GC=50.0% L=46 origin=grnade_3d_sample
+GGUGGCUUAAUCUGGAAGCCACCGAAGGUGUAACAUUCUAGCCUUC
+>resc_chimera_kissing_seq14 scaffold=resc_chimera_kissing temp=0.12 GC=54.3% L=46 origin=grnade_3d_sample
+GGUGGCGAAAUCUGGGAGCCACCCUUGGUGUACCAAAAUAGCCAAG
+>resc_chimera_kissing_seq15 scaffold=resc_chimera_kissing temp=0.12 GC=47.8% L=46 origin=grnade_3d_sample
+GGUGGCGAAAUCUUGUAGCCACCCUAGGUGUAAUAGUAUAGCCUAG
+>resc_chimera_kissing_seq16 scaffold=resc_chimera_kissing temp=0.12 GC=54.3% L=46 origin=grnade_3d_sample
+GGUGGCUAAAUCUGGUAGCCACCCUUGGUGUACCAUGCUAGCCAAG
+>resc_chimera_kissing_seq17 scaffold=resc_chimera_kissing temp=0.12 GC=54.3% L=46 origin=grnade_3d_sample
+GGUGGCGAAAUCUGGGAGCCACCCUUGGUGUACCAAUUUAGCCAAG
+>resc_chimera_kissing_seq18 scaffold=resc_chimera_kissing temp=0.12 GC=58.7% L=46 origin=grnade_3d_sample
+GGCGGUGAAAUCUGGUAGCCGCCCUUGGUGUACCAGGAUAGCCAAG
+>resc_chimera_kissing_seq19 scaffold=resc_chimera_kissing temp=0.12 GC=45.7% L=46 origin=grnade_3d_sample
+GGUGGCUAAGUAUUCUUGCCACCGAUGGUGUAGUAUUAUAGCCAUC
+>resc_chimera_kissing_seq20 scaffold=resc_chimera_kissing temp=0.12 GC=50.0% L=46 origin=grnade_3d_sample
+GGUGGUGUAGUAGUGGAGCCACCCUUGGUGUAACAUUAUAGCCAAG
+>resc_chimera_kissing_seq21 scaffold=resc_chimera_kissing temp=0.12 GC=54.3% L=46 origin=grnade_3d_sample
+GGUGGUGAAAUCUGGGAGCCACCCUUGGUGUACCAGUUUAGCCAAG
+>resc_chimera_kissing_seq22 scaffold=resc_chimera_kissing temp=0.12 GC=60.9% L=46 origin=grnade_3d_sample
+GGUGGCGAAAUCUGGGAGCCACCGUUGGCGUACCAGUCUAGCCAAC
+>resc_chimera_kissing_seq23 scaffold=resc_chimera_kissing temp=0.14 GC=56.5% L=46 origin=grnade_3d_sample
+GGUGGUGAAAUGUUGGAGCCACCGCUGGUGUACUAGCAUAGCCAGC
+>resc_chimera_kissing_seq24 scaffold=resc_chimera_kissing temp=0.14 GC=45.7% L=46 origin=grnade_3d_sample
+GGUGGCUUACUAGUGAAGCCACCGUUGAUGUACCAUUUUAGUCAAC
+>resc_chimera_kissing_seq25 scaffold=resc_chimera_kissing temp=0.14 GC=52.2% L=46 origin=grnade_3d_sample
+GGUGGCUUAGUAGUGAAGCCACCGUUGGUGUACCAGUAUAGCCAAC
+>resc_rigid_3wj_seq01 scaffold=resc_rigid_3wj temp=0.10 GC=45.1% L=51 origin=grnade_3d_sample
+AAGUUUCCUAAAAUAGUGGGAACGUUUAGACGGAGAACCUCCAAUGCUCCC
+>resc_rigid_3wj_seq02 scaffold=resc_rigid_3wj temp=0.10 GC=39.2% L=51 origin=grnade_3d_sample
+AAGUUUCCUAAUAUAGUGGGAACGUUUAGACAGAAAACUUCAGACGUUCCC
+>resc_rigid_3wj_seq03 scaffold=resc_rigid_3wj temp=0.12 GC=45.1% L=51 origin=grnade_3d_sample
+GAGUUUCCUAAAAUAGUGGGAACGAUCAAACGGAAACCCUCCAAUGUUCCC
+>resc_rigid_3wj_seq04 scaffold=resc_rigid_3wj temp=0.12 GC=41.2% L=51 origin=grnade_3d_sample
+AAGUUUCCUAAAAUAGUGGGAACGUUUAGACGGAAAGCUUCCAACUUUCCC
+>resc_rigid_3wj_seq05 scaffold=resc_rigid_3wj temp=0.12 GC=41.2% L=51 origin=grnade_3d_sample
+AAGUUUCCUAAUAUGGUGGGAACGUUUAGACAGAAAACCUCAGACGUUCUC
+>resc_rigid_3wj_seq06 scaffold=resc_rigid_3wj temp=0.12 GC=39.2% L=51 origin=grnade_3d_sample
+AAGUUUCCUAAAAUAGUGGGAACGUUUAGACGGAAAACUUCCAACUUUCCC
+>resc_rigid_3wj_seq07 scaffold=resc_rigid_3wj temp=0.12 GC=39.2% L=51 origin=grnade_3d_sample
+AAGUUUCCUAAAAUAGUGGGAACGUUUAGACGGAAAACCUCCAAUUUUCCC
+>resc_rigid_3wj_seq08 scaffold=resc_rigid_3wj temp=0.12 GC=39.2% L=51 origin=grnade_3d_sample
+AAGUUUCCUUAUAUGGUGGGAACGUUUAAACGGAAAACCUCCAAUUUUCCC
+>resc_rigid_3wj_seq09 scaffold=resc_rigid_3wj temp=0.14 GC=45.1% L=51 origin=grnade_3d_sample
+AACUUUCCUAAAAUUGUGGGAAGGUUUAGACGGAAAGCCUCCAACGUUCCC
+>resc_rigid_3wj_seq10 scaffold=resc_rigid_3wj temp=0.14 GC=39.2% L=51 origin=grnade_3d_sample
+GAGUUUCCUAAAAUAGUGGGAACGAUCAAACGGAAAACUUCCAAUAUUCCC
+>resc_rigid_3wj_seq11 scaffold=resc_rigid_3wj temp=0.14 GC=45.1% L=51 origin=grnade_3d_sample
+AAGCUUCCUAAUAUAGUGGGAGCGUUUAAACGGAGAACCUCCAAUUCUCCC
+>resc_rigid_3wj_seq12 scaffold=resc_rigid_3wj temp=0.16 GC=45.1% L=51 origin=grnade_3d_sample
+GAGUUUCCUAAAAUCGUGGGAACGAUUAAACGGAAAGACUCCAAGGUUCCC
+>resc_rigid_3wj_seq13 scaffold=resc_rigid_3wj temp=0.16 GC=39.2% L=51 origin=grnade_3d_sample
+AAGUUUCCUUAUAUUGUGGGAACGUUUAGACAGAAUACGUCGGACGUUUUC
+>resc_rigid_3wj_seq14 scaffold=resc_rigid_3wj temp=0.18 GC=56.9% L=51 origin=grnade_3d_sample
+GAGUUUCCUAAUAUGGUGGGAACUGUUAGAGGGGAGGCCUCCAACCGCCCC
+>resc_rigid_3wj_seq15 scaffold=resc_rigid_3wj temp=0.18 GC=60.8% L=51 origin=grnade_3d_sample
+GGGUUUCCUAAAAUGGUGGGGACCGUUAGGGAGAGGGGUUCGAACCCCCCG
+>resc_rigid_3wj_seq16 scaffold=resc_rigid_3wj temp=0.18 GC=47.1% L=51 origin=grnade_3d_sample
+AAGUUUCCUAAUAUAGUGGGAACGUUUAGACGGAGAACCGCAAACGCUCCG
+>resc_rigid_3wj_seq17 scaffold=resc_rigid_3wj temp=0.18 GC=39.2% L=51 origin=grnade_3d_sample
+AGGUUCCCUAAAAUUGUGGGAACCGUUAGAAAGAAAAAUGCGAACUUUCCU
+>resc_rigid_3wj_seq18 scaffold=resc_rigid_3wj temp=0.18 GC=49.0% L=51 origin=grnade_3d_sample
+AAGUUUCCUAAUAAGGUGGGAACGGUUAGACGGAAACCCUCCGAAGUUCCC
+>resc_rigid_3wj_seq19 scaffold=resc_rigid_3wj temp=0.20 GC=54.9% L=51 origin=grnade_3d_sample
+AAGUUUCCUAAUAUGGUGGGAACGUUUAAACGGGGAGUCCCCGGGUCCCCC
+>resc_rigid_3wj_seq20 scaffold=resc_rigid_3wj temp=0.20 GC=41.2% L=51 origin=grnade_3d_sample
+AAGUUUCCUAAAAUAGUGGGAACGUUUAAGCGGAGAACUUCCAAUUCUCCC
+>resc_rigid_3wj_seq21 scaffold=resc_rigid_3wj temp=0.20 GC=39.2% L=51 origin=grnade_3d_sample
+AGGUUUCAUAAUAUGGUUGGAACCGUUAGGAGAAGAAUCUGAAAGACUGUG
+>resc_rigid_3wj_seq22 scaffold=resc_rigid_3wj temp=0.20 GC=39.2% L=51 origin=grnade_3d_sample
+AAGUUUCCUAAUAUAGUGGGAACGUUUAGACGGAAAACUUCCGAUUUUCCC
+>resc_rigid_3wj_seq23 scaffold=resc_rigid_3wj temp=0.20 GC=41.2% L=51 origin=grnade_3d_sample
+AUGUUUCCUAAAAUAGUGGGAACAUUAAAAGGGAAAGCUUCCAGCGUUCCC
+>resc_rigid_3wj_seq24 scaffold=resc_rigid_3wj temp=0.20 GC=39.2% L=51 origin=grnade_3d_sample
+AAGUUUCCUAAUAUAGUGGGAACGUUUUGACAGAAAACCUCAGACCUUCCU
+>resc_rigid_3wj_seq25 scaffold=resc_rigid_3wj temp=0.22 GC=43.1% L=51 origin=grnade_3d_sample
+AAGCUUCCUAAAAUAGUGGGAGCGUUUAGACGAAAAACCUGAGACGUUUCC
+>resc_srl_dual_seq01 scaffold=resc_srl_dual temp=0.10 GC=53.8% L=39 origin=grnade_3d_sample
+GGAAGGGAAGGGUAGAACGAAAGGAAACACUGAAGCCCC
+>resc_srl_dual_seq02 scaffold=resc_srl_dual temp=0.10 GC=53.8% L=39 origin=grnade_3d_sample
+GGAAGAGAAGGAGAGAACGAAAGGAACCCCUUAACCCCG
+>resc_srl_dual_seq03 scaffold=resc_srl_dual temp=0.10 GC=56.4% L=39 origin=grnade_3d_sample
+GGAAGGGAAGGCUAGACUGAGAAGAACGACUCAACGCCG
+>resc_srl_dual_seq04 scaffold=resc_srl_dual temp=0.10 GC=41.0% L=39 origin=grnade_3d_sample
+GGAGAGGAAAGCUAGAACGAAAGGAACAAAAAAACACCU
+>resc_srl_dual_seq05 scaffold=resc_srl_dual temp=0.10 GC=59.0% L=39 origin=grnade_3d_sample
+GGAAGGGAAGGAGGGAAGGAGACGAACAACCCAAUCCCC
+>resc_srl_dual_seq06 scaffold=resc_srl_dual temp=0.10 GC=56.4% L=39 origin=grnade_3d_sample
+GGAAGGGAAGGAGAGAACGAAAGGAACCCCUUCCUCCUC
+>resc_srl_dual_seq07 scaffold=resc_srl_dual temp=0.10 GC=59.0% L=39 origin=grnade_3d_sample
+GGAAGGGACAGCGAGAGCGAAAGGAACGAAAAACCCCCG
+>resc_srl_dual_seq08 scaffold=resc_srl_dual temp=0.10 GC=46.2% L=39 origin=grnade_3d_sample
+GGAAGGGAAGGCUAGACUGAAAAGAAAAACUUCCUCCUG
+>resc_srl_dual_seq09 scaffold=resc_srl_dual temp=0.10 GC=56.4% L=39 origin=grnade_3d_sample
+GGGAAGGAAAGCGAGAGUGAAAGGAACGAAACACCCCCC
+>resc_srl_dual_seq10 scaffold=resc_srl_dual temp=0.10 GC=61.5% L=39 origin=grnade_3d_sample
+GGAAGGGAAGGAGAGAAGGAAACGACCCCCUUCCUCCCG
+>resc_srl_dual_seq11 scaffold=resc_srl_dual temp=0.10 GC=61.5% L=39 origin=grnade_3d_sample
+GGGAGGGAAAGCGAGAGCGAGAGGAACGAAAAACGCGCG
+>resc_srl_dual_seq12 scaffold=resc_srl_dual temp=0.10 GC=56.4% L=39 origin=grnade_3d_sample
+GGAGGGGAAAGCUGGAGUGAGAGGAAAGAAAAGAGGGGG
+>resc_srl_dual_seq13 scaffold=resc_srl_dual temp=0.10 GC=53.8% L=39 origin=grnade_3d_sample
+GGAAGGGAAAGCGAGAGUGAGAGGAACGAAAAAACCCCC
+>resc_srl_dual_seq14 scaffold=resc_srl_dual temp=0.12 GC=48.7% L=39 origin=grnade_3d_sample
+GGAAGGGAAAGCUAGAGCGAAAGGAACAAAAAACCGCUC
+>resc_srl_dual_seq15 scaffold=resc_srl_dual temp=0.12 GC=56.4% L=39 origin=grnade_3d_sample
+GGAGGGGAAAGCUAGAGCGAGAGGAAAGAAAAGAGGGGG
+>resc_srl_dual_seq16 scaffold=resc_srl_dual temp=0.12 GC=59.0% L=39 origin=grnade_3d_sample
+GGAGGGGACAGCUAGACCGAAAGGAACGAAAAACCCCCC
+>resc_srl_dual_seq17 scaffold=resc_srl_dual temp=0.12 GC=43.6% L=39 origin=grnade_3d_sample
+GGAAAGGAAAGCUAGAGUGAAAGGAAAGAAAAAAGCCCC
+>resc_srl_dual_seq18 scaffold=resc_srl_dual temp=0.12 GC=51.3% L=39 origin=grnade_3d_sample
+GGGAAGGACAGUGAGAGCGAAAGGAAAAAAACAACCCCC
+>resc_srl_dual_seq19 scaffold=resc_srl_dual temp=0.12 GC=43.6% L=39 origin=grnade_3d_sample
+GGGAAGGAAAGCUAGAGUGAGAAGAAAGAAAAAACCCCU
+>resc_srl_dual_seq20 scaffold=resc_srl_dual temp=0.12 GC=48.7% L=39 origin=grnade_3d_sample
+GGAAGGGAAAGCGAGAGUGAAAAGAACACAUUCCUCCCU
+>resc_srl_dual_seq21 scaffold=resc_srl_dual temp=0.12 GC=46.2% L=39 origin=grnade_3d_sample
+GGAAGGGAAGGCUAGAAUGAAAAGAAAACCUUCCUUCCG
+>resc_srl_dual_seq22 scaffold=resc_srl_dual temp=0.12 GC=41.0% L=39 origin=grnade_3d_sample
+GGAAGGGAAAGCUAGAGUGAAAAGAAAGAAAAACACCCU
+>resc_srl_dual_seq23 scaffold=resc_srl_dual temp=0.12 GC=41.0% L=39 origin=grnade_3d_sample
+GGAAAGGAAAGUGAGAACGAAAGGAACACAAAAAAACCG
+>resc_srl_dual_seq24 scaffold=resc_srl_dual temp=0.12 GC=38.5% L=39 origin=grnade_3d_sample
+GGAAGGGAAAGCUAGAACGAAAGGAACAAAAAAAAACCU
+>resc_srl_dual_seq25 scaffold=resc_srl_dual temp=0.12 GC=48.7% L=39 origin=grnade_3d_sample
+GGAAAGGAAAGCGAGAACGAAAGGAACACGUUAACCCUC
